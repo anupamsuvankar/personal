@@ -1,8 +1,29 @@
 {
-    "eve": "https://translate-martha-front-lloyd.trycloudflare.com",
-    "inventory": "https://pollution-quilt-sending-furniture.trycloudflare.com",
-    "monitor": "https://suffering-item-entry-parks.trycloudflare.com",
-    "movie": "https://distributor-clark-peace-scripting.trycloudflare.com",
-    "nas": "https://graham-schedules-advances-signs.trycloudflare.com",
-    "personal": "https://note-singer-soup-ours.trycloudflare.com"
+  "eve": {
+    "public_url": "https://translate-martha-front-lloyd.trycloudflare.com"
+  },
+  "inventory": {
+    "public_url": "https://pollution-quilt-sending-furniture.trycloudflare.com"
+  },
+  "monitor": {
+    "public_url": "https://suffering-item-entry-parks.trycloudflare.com"
+  },
+  "nas": {
+    "public_url": "https://graham-schedules-advances-signs.trycloudflare.com"
+  },
+  "personal": {
+    "public_url": "https://note-singer-soup-ours.trycloudflare.com"
+  },
+  "movies": {
+    "public_url": "https://distributor-clark-peace-scripting.trycloudflare.com"
+  },
+  "blr-monitor": {
+    "public_url": "https://blr-monitor.trycloudflare.com"
+  },
+  "ha": {
+    "public_url": "https://creating-qty-reggae-locale.trycloudflare.com"
+  },
+  "blr-logs": {
+    "public_url": "https://blr-logs.trycloudflare.com"
+  }
 }
