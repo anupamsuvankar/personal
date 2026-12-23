@@ -108,20 +108,20 @@
       fetch("../../tunnels.json")
         .then((res) => res.json())
         .then(async (data) => {
+          const eveUrl = data.eve.public_url;
           try {
-            const response = await fetch(data.eve, { method: "HEAD" });
-
-            if (response.ok) {
-              window.location.href = data.eve;
+            const res = await fetch(`${eveUrl}/health`);
+            if (res.ok) {
+              window.location.href = `${eveUrl}`;
             } else {
               window.location.href = "server-down.html";
             }
-          } catch (err) {
+          } catch {
             window.location.href = "server-down.html";
           }
         })
         .catch(() => {
-          document.body.innerHTML = "Failed to load redirect.";
+          document.body.innerHTML = "Failed to load tunnels.json";
         });
     </script>
   </body>
